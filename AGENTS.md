@@ -39,3 +39,8 @@ X のフォロー・フォロワーを手元で管理するツール。xporter�
 - 設定の保存先：猶予期間・見直し期間・FF比の幅・自分のアイコンはデータ（`settings`・`meta`）に置き、どの端末でも同じ。テーマ（`xff-theme`）とタグの表のたたみ（`xff-tag-collapsed`）はその端末のブラウザ（localStorage）にだけ置く。
 - テストや試し用データに本物のエクスポートや実在のアカウントを使わない（個人データ）。架空のアカウントで書く。
 - 時刻を使う判定は `Store` に渡す `now` で動かし、テストで実時間を待たない。
+
+## AELで設計条件を確認する
+
+- ダウンロードの取り込み・SQLite保存・ローカル配信の設計条件と関連テストは [AELの仕様](.ael/system.k) を参照する。
+- 対象ファイルを直す前に、[AEL 0.3.0](https://github.com/0xff-ai/ael/releases/tag/v0.3.0) で `ael --no-daemon contract <ファイル>` を実行する。修正後は既存のテストと `ael --no-daemon check --strict` を通す。

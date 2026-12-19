@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "invariant.remove_after_import": {
+      "verifier_files": {
+        "test/autoimport.test.js": {
+          "content_hash": "782bef0bc850144e7f77790a7d4324fc8056fb1cf407e893f285967b0b1a1412"
+        }
+      }
+    },
+    "component.autoimport": {
+      "signatures": {
+        "src::autoimport::createAutoImporter": {
+          "file": "src/autoimport.js",
+          "signature_hash": "01c7a19ffae929009df4398bed47eac5237e13bf2fc482a2dc2ec987a5b55454"
+        }
+      }
+    },
+    "component.server": {
+      "signatures": {
+        "src::server::createApp": {
+          "file": "src/server.js",
+          "signature_hash": "33815dc8bd7ba26e1379a5517b272598889a0c04b1c50e9e2be89db0652a42c8"
+        }
+      }
+    },
+    "component.store": {
+      "signatures": {
+        "src::store::Store": {
+          "file": "src/store.js",
+          "signature_hash": "563f766128b7f6a56ba44e8a091375e2f8628d166cb7d026740df5edea840ad9"
+        }
+      }
+    }
+  }
+}
